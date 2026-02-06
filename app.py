@@ -1,0 +1,12 @@
+"""Main entrypoint for Excellence IT Services desktop app."""
+
+from ui.main_window import MainWindow
+
+
+def main() -> None:
+    app = MainWindow()
+    app.mainloop()
+
+
+if __name__ == "__main__":
+    main()
